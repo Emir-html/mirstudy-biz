@@ -1,0 +1,1 @@
+{"check":"Строгий минимум","error_or_check":"На 7 и 11% есть ничья.","id":"act.41d349a00582b8.mini.f21","prompt_sha256":"816caa7bb235ffff7716bc6ad86321dd6c1ecc9a465f9cba2da9b01c43e02ad8","solution":"Нужны x+27<2x+20 и x+27<38. Отсюда 7< x<11, подходят 8, 9, 10%."}

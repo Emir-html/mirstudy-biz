@@ -1,0 +1,1 @@
+{"check":"Мультипликатор · EV/EBIT","error_or_check":"EBIT меньше EBITDA при положительной амортизации.","id":"act.2f270fbddeba7a.mini.f21","prompt_sha256":"d97165dbbb7e2439fd5e68c64c9dd2dd1bd07e89a3f493788d09e49119dede32","solution":"EBIT=42−12=30 млн ₽. EV/EBIT=210/30=7."}

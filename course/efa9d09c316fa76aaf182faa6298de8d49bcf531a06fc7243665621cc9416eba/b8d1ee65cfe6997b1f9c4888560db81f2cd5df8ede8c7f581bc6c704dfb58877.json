@@ -1,0 +1,1 @@
+{"correct_ordinal":1,"explanation":"Из списка партнёра исключаем уже приглашённых магазином. 270 − 95 = 175. Число 605 даёт весь объединённый охват.","id":"biz27.deep-line-allies.sigma.1","options":["175 человек","605 человек"],"prompt_sha256":"2ef6cb88ca665dd11e418cbec39db9b9b686f9128e865aa11848ce3e3bfce8eb"}

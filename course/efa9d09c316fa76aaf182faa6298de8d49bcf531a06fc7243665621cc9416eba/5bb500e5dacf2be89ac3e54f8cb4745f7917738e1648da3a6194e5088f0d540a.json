@@ -1,0 +1,1 @@
+{"correct_ordinal":2,"explanation":"При расчёте по серединам спрос вырос на 4/10, цена снизилась на 50/125. Отношение 0,4 к −0,4 даёт −1. Значение −1,5 получается по начальным базам.","id":"biz27.deep-arc-demand.sigma.1","options":["−1,5","−1"],"prompt_sha256":"c45bfcdbcbcb8d66937ac375c62d611fd6cbcc8f5b0c5cc83eaa18b9941e3da8"}

@@ -1,20 +1,57 @@
-// Офлайн-режим сайта «МирСтади · Основы бизнеса»: всё нужное хранится на устройстве после первого открытия.
-const CACHE = "mirstudy-biz-df129e89";
-const FILES = ["./", "assets/index-e3b0f311.css", "assets/index-ed08b2f9.js", "favicon.svg", "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "index.html", "manifest.webmanifest", "tg-web-app.js"];
-self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
-});
-self.addEventListener("activate", (e) => {
-  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k.startsWith("mirstudy-biz-") && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
-});
-self.addEventListener("fetch", (e) => {
-  const req = e.request;
-  if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
-  if (req.mode === "navigate") {
-    // страница: сначала сеть (чтобы получать обновления), без сети — из кэша
-    e.respondWith(fetch(req).then((r) => { const copy = r.clone(); caches.open(CACHE).then((c) => c.put("./", copy)); return r; })
-      .catch(() => caches.match("./").then((r) => r || caches.match("index.html"))));
-    return;
-  }
-  e.respondWith(caches.match(req).then((hit) => hit || fetch(req)));
-});
+// МирСтади Бизнес. Static shell installed atomically. No prefetch of practice answers.
+const ROOT=self.registration.scope
+const CACHE="mirstudy-biz-biz-vp23-e0374a20f08b"
+const PREVIOUS="mirstudy-biz-df129e89"
+const COURSE="mirstudy-biz-pages-vp-sha256-v1"
+const FILES={"assets/index-e0374a20f08b1b73.js":"e0374a20f08b1b73a762f70b5c5fd1bb54d3394a0f68440fe5ae9c3cfb50e7ac","assets/index-e3b0f311.css":"e3b0f3111831ef51419b4dad27863377a2d9695e9c1aa3633e698a575ef5aa50","assets/index-ed08b2f9.js":"ed08b2f913e70ceff4f9f8660abb9d02e7e8770bf728f993edc59d3117ea86b5","assets/packets-d034a014b6949afd.js":"d034a014b6949afdbb7e2cf478116f85eec7f6d34d622b3934629bf12aa5b72f","assets/pilot-2fa48f14bc5dd157.css":"2fa48f14bc5dd157eed8f42afef885e4bada55590e28b862b6d80e6b4d7c097d","favicon.svg":"31b40650b6f61e882607b661f74c1d721b183dab32d849950359506fd1381b79","icons/apple-touch-icon.png":"cda357aac2b14ec247a4555ee1bcea968aabefa9ec04977c1ea67803e5925725","icons/icon-192.png":"75cbf26f69759edfc41be1a9fa7ede146043bc9b6522673cfc21a3ac81b39cc1","icons/icon-512.png":"136d5f061dfae13d0ddea7f90e8d7a10af19fcbe6f3b10186daae8d337296c1c","icons/maskable-512.png":"0cb254afe2657ab22bfa680a43eb9e4b3d4c9f4835aa8f032e57c367516a64ec","index.html":"ddacbe208cfee803a2ea7ddb12ad78a3031108e3de8089b2d7bc85951a47e35b","manifest.webmanifest":"01fbe87fe68ecd86bb6519e4df3bd43838fd69f1d015d42f4212102ac5b9fe6d","tg-web-app.js":"ee7fc2e0150fcf51be9fc90aa800d7f2a97549aa8dc73b107cc2a9d8089b6d1b"}
+const local=path=>new URL(path,ROOT).href
+async function valid(response,pin){
+ if(!response.ok||response.redirected)return false
+ const digest=await crypto.subtle.digest('SHA-256',await response.clone().arrayBuffer())
+ return Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('')===pin
+}
+self.addEventListener('install',event=>event.waitUntil((async()=>{
+ const cache=await caches.open(CACHE)
+ await Promise.all(Object.entries(FILES).map(async([path,pin])=>{
+  const res=await fetch(local(path),{cache:'reload',credentials:'omit'})
+  if(!await valid(res,pin))throw Error('Release integrity: '+path)
+  await cache.put(local(path),res)
+ }))
+ await self.skipWaiting()
+})()))
+self.addEventListener('activate',event=>event.waitUntil((async()=>{
+ await self.clients.claim()
+ if(PREVIOUS!==CACHE)await caches.delete(PREVIOUS)
+})()))
+async function navigation(req){
+ try{
+  const fresh=await fetch(req,{cache:'no-store'})
+  if(fresh.ok)return fresh
+ }catch{}
+ return (await (await caches.open(CACHE)).match(local('index.html')))||Response.error()
+}
+async function packet(req,pin){
+ let cache
+ try{
+  cache=await caches.open(COURSE)
+  const hit=await cache.match(req.url)
+  if(hit&&await valid(hit,pin))return hit
+ }catch{}
+ const res=await fetch(req,{cache:'no-store'})
+ if(!await valid(res,pin))return new Response('Revision mismatch',{status:502})
+ try{await cache?.put(req.url,res.clone())}catch{}
+ return res
+}
+self.addEventListener('fetch',event=>{
+ const req=event.request,u=new URL(req.url)
+ if(req.method!=='GET'||!req.url.startsWith(ROOT)||req.headers.has('range'))return
+ const path=u.pathname.slice(new URL(ROOT).pathname.length)
+ if(req.mode==='navigate'&&['','index.html','404.html'].includes(path)){
+  event.respondWith(navigation(req));return
+ }
+ if(!u.search&&Object.hasOwn(FILES,path)){
+  event.respondWith(caches.open(CACHE).then(async c=>(await c.match(local(path)))||fetch(req)));return
+ }
+ if(/^course\/[a-f0-9]{64}\/[a-zA-Z0-9.-]+\.json$/.test(path)&&/^\?v=[0-9a-f]{64}$/.test(u.search))
+  event.respondWith(packet(req,u.search.slice(3)))
+})

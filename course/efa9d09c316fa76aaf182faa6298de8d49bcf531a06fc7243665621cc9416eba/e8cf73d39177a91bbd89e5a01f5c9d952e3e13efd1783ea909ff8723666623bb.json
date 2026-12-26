@@ -1,0 +1,1 @@
+{"correct_ordinal":2,"explanation":"Срок исключает третью мастерскую из срочного сегмента. Первая выполнила 42 из 120 срочных заказов, то есть 35%.","id":"biz27.deep-market-radius.sigma.1","options":["20%","35%"],"prompt_sha256":"b431cb3624488dbd81388f5b3c67ee521acca36b9ad2833adf2e00d4676cb0c0"}

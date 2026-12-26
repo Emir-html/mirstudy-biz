@@ -1,0 +1,1 @@
+{"correct_ordinal":2,"explanation":"Остаток движется от 215 до 35 штук. Среднее (215+35)/2=125. Резерв постоянно остаётся на складе.","id":"biz27.deep-buffer-cost.sigma.1","options":["107,5 штуки","125 штук"],"prompt_sha256":"289edba8387b92dda2fc30c68a263d287533b8ea94b83ea2f80d194dbeafed29"}
