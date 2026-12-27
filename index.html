@@ -2,7 +2,7 @@
 <html lang="ru" data-theme="light">
   <head>
     <base href="/mirstudy-biz/">
-    <meta name="ms-version" content="biz-full321-3b1978a3e8fb">
+    <meta name="ms-version" content="biz-int321-25ca05795929">
     <meta charset="utf-8" />
     <meta name="copyright" content="© 2026 МирСтади. Все права защищены." />
     <meta name="robots" content="noai, noimageai" />
@@ -51,7 +51,7 @@
         document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
       } catch (e) {}
     </script>
-    <script type="module" crossorigin src="./assets/index-3b1978a3e8fb9680.js"></script>
+    <script type="module" crossorigin src="./assets/index-25ca057959295041.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-e3b0f311.css">
   <link rel="stylesheet" href="./assets/pilot-f6200170d695b73e.css">
   </head>
@@ -475,6 +475,23 @@ html.mss-on .sidebar .logo>*,html.mss-on .topbar a.row>svg,html.mss-on .topbar a
 })();
 </script>
 <!--/splash-->
-    <div id="root"></div>
+    <div id="root"></div><script>
+(function(){
+ var root=document.getElementById("root"),panel;
+ function check(){
+  if(root.firstElementChild){if(panel){panel.remove();panel=null}return}
+  if(panel)return;
+  panel=document.createElement("div");panel.className="page stack";panel.setAttribute("role","alert");
+  panel.innerHTML='<p class="notice err">Не удалось запустить приложение. Проверьте соединение.</p><div class="row wrap"><button class="btn btn-primary">Повторить</button><button class="btn btn-ghost">Назад</button></div>';
+  panel.querySelector(".btn-primary").onclick=function(){location.reload()};
+  panel.querySelector(".btn-ghost").onclick=function(){if(history.length>1)history.back();else location.reload()};
+  root.after(panel);
+ }
+ new MutationObserver(function(){if(root.firstElementChild)check();else setTimeout(check,900)}).observe(root,{childList:true});
+ window.addEventListener("error",function(ev){if(ev.target&&ev.target.type==="module")setTimeout(check,100)},true);
+ setTimeout(check,14000);
+})();
+</script>
+
   </body>
 </html>
