@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.funding.r1.a","errors":["Вычитание 3 % от возврата завысит проценты."],"maximum":"0,24 · 45 ÷ 360 = 0,03. Выдача 82,4 ÷ 1,03 = 80 тыс. ₽. Проверка 80 · 1,03 = 82,4.","mode":"self_check","prompt_sha256":"c1ad7cfd2c0ee89bb7d6e7cc771c8a8739fdb76a40e2d70a77b6cb07c6ee9506","max":0,"xp":0}

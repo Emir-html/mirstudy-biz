@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.service-process.s1.a","errors":["Уход уменьшает остаток."],"maximum":"5 + 20 − 17 − 1 = 7 осталось, 7 − 3 = 4 ждут.","mode":"self_check","prompt_sha256":"9486887855df2703e8c2aa02765edbcd667ea303d84d62c49f25dcd28623614a","max":0,"xp":0}

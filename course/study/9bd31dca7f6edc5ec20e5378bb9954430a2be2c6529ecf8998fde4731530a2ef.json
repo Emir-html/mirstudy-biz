@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.demand-price.r2.a","errors":["Скидка означает отрицательный темп цены."],"maximum":"(5 ÷ 50) ÷ (−20 ÷ 100) = −0,5.","mode":"self_check","prompt_sha256":"bd65c42bf57b300a0aaa742127fafab26140f62ac10ef83cff20d004b9f1c819","max":0,"xp":0}

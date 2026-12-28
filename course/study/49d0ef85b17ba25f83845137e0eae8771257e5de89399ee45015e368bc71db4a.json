@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.fin4.cash.ratio.b","errors":["Завтрашний платёж не закрывает сегодняшний разрыв."],"maximum":"Быстрая 60/50 = 1,2. Текущая 120/50 = 2,4. Сегодня не хватает 50 − 10 = 40.","mode":"self_check","prompt_sha256":"6b89bb045ab8c8afc8d58c56ffddd7e593cdba89db7f5d376ae2b8f4e84ad238","max":0,"xp":0}

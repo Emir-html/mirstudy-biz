@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.capacity.s5.a","errors":["Дробь часа переводят в минуты умножением на 60."],"maximum":"Было 60, стало 72, рост 20 %. Один выполнит 20 ÷ 6 за 3 часа 20 минут.","mode":"self_check","prompt_sha256":"53688b087415dc0015de6a2dcec8bd8ef2390bf6ffb9d0830d10f614c5aeb44e","max":0,"xp":0}

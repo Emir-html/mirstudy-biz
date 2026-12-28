@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.unit-cost.r3.a","errors":["Прибавлять единицу к уже округлённым семи не нужно."],"maximum":"В обоих случаях 7 продаж и 73 ₽. Шесть ниже 6,4, а 74 выше 73,2.","mode":"self_check","prompt_sha256":"06db1a6bd22a587314f3956177ffc0ed745e3f3ac11bf6baef9df6e9cdb3a489","max":0,"xp":0}

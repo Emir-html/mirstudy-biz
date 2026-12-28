@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.inventory.s3.a","errors":["Цена штуки не равна её весу в бюджете."],"maximum":"Стоимость 1 500 и 500 ₽, сумма 2 000 ₽. Доли 75 % и 25 %.","mode":"self_check","prompt_sha256":"a692be1efe9c91d5d80f0bd33392156eaaf958a2387c8e2f62e69d3364d14e41","max":0,"xp":0}

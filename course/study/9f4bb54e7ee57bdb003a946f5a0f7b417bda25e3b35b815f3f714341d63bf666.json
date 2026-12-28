@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.strategy.s1.a","errors":["Рост отсчитывают от 200."],"maximum":"Рост 10 ÷ 200 = 5 %, отношение 30 ÷ 60 = 0,5. Низкие рост и доля.","mode":"self_check","prompt_sha256":"195df4ad9d0372af8dbd8b064b9848afd918e55185fee7fcbb9ca7c4b141b734","max":0,"xp":0}

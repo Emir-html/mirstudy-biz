@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.composition.s1.b","errors":["Отрицательная доля невозможна."],"maximum":"0,75 + 0,75 = 1,5 п. п. Порог −1 ÷ 2 = −0,5 вне диапазона. Нет.","mode":"self_check","prompt_sha256":"46231b938e5afd0cb558964a6cc5e5347cf6bb0dd33d00a2406d9d631611dc20","max":0,"xp":0}

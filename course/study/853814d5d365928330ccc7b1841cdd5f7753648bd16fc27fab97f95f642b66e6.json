@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.tax.r3.b","errors":["Отрицательная разность не создаёт выплаты."],"maximum":"Вычет 10. А = 40 − 10 = 30, Б = 0 монет. Выбрать Б.","mode":"self_check","prompt_sha256":"2d0cf3f380ebd2aba17a7f6e2e0cb9958d821482d8a4bd24a377c985007fde30","max":0,"xp":0}

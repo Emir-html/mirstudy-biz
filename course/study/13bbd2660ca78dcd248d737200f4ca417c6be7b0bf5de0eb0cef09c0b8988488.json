@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.cash-ledger.s2.a","errors":["Повторное включение прочего дохода в EBITDA завысит операционный результат."],"maximum":"EBITDA равна 75 + 16 = 91, EBT равна 75 − 11 + 6 = 70, NI равна 70 − 14 = 56 тыс. ₽.","mode":"self_check","prompt_sha256":"07acbb05d549d0dfa8ee8daa4a517dd47b66521151db0cd070493f9e5d76cc16","max":0,"xp":0}

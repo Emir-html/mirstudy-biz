@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.cash-budget.s1.a","errors":["Проверка каждой доплаты отдельно скрывает превышение."],"maximum":"Максимум 140 + 12 + 9 = 161. Добавь 161 − 155 = 6 тыс. ₽.","mode":"self_check","prompt_sha256":"95f57ef0e0d08be05a96cb092e76dc9544bdb246e9c1fca3b1e5a5fab2742dce","max":0,"xp":0}

@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.demand-price.s2.b","errors":["Нельзя исключать отказ из сравнения."],"maximum":"40 > 30, вторая лучше первой, но выигрыши −15 и −5 ₽. Выберут отказ с нулём.","mode":"self_check","prompt_sha256":"0fde7cdc9058c4b99966153c2dedc9eb324d7e7b5aab8c8a41b04f541d5bcfff","max":0,"xp":0}

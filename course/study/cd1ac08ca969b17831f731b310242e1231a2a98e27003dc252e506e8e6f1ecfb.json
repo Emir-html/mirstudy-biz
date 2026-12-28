@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.tax.r1.a","errors":["Если взять 15 % от 920, получится 138 монет вместо 120."],"maximum":"800 × 1,15 = 920, 920 ÷ 1,15 = 800, сбор 120 монет.","mode":"self_check","prompt_sha256":"e4ce68cfcfbf6de3f5753a5099e1b29abc316614ad4b0ff7f1bc8d6d56b54d85","max":0,"xp":0}

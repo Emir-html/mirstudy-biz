@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.service-process.s1.b","errors":["Нельзя переносить четверых в следующий час."],"maximum":"До закрытия ждут 18 − 12 − 2 = 4. Они уходят. Остаются 18 − 12 − 4 = 2 в работе, очередь нулевая.","mode":"self_check","prompt_sha256":"fa57280cb11e2016eee00c0c20c7ee28abc774efe110b00aff5d980de332fe4d","max":0,"xp":0}

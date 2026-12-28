@@ -1,0 +1,1 @@
+{"answer":"180","error_or_check":"Доля от SAM, не TAM.","formula_id":"msbiz.vp27.add.market-size-paid.F1","id":"msbiz.vp27.add.market-size-paid.F1.mini","max":0,"reason":"SAM=200·3=600, min(600·0,4;180)=180.","source":"author_original","unit":"заказов/год"}

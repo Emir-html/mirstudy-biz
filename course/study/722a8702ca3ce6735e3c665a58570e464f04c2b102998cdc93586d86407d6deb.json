@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.demand-price.r4.b","errors":["Округление вниз нарушит цель."],"maximum":"1700 ÷ 80 = 21,25. Нужно 22 набора, доступен 21. Выручка 1680 ₽, недостача 20 ₽.","mode":"self_check","prompt_sha256":"85c35a0c5e61ee04bbd479cf64ce5c79adf5d86ea253a7dd85c3d0b41d7f8536","max":0,"xp":0}

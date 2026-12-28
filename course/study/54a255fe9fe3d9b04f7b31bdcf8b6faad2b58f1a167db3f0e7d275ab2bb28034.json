@@ -1,0 +1,1 @@
+{"check":"Стандартизация","error_or_check":"У обеих версий нужна одна и та же доля.","id":"act.18c051dcb6b520.mini.f21","prompt_sha256":"de3aecb4631bd1d2d97027367c3e4b2eea82c7aa229d931cd12ca42d1976fa9f","solution":"При 6w−4(1−w)=0. Получаем w=0,4, то есть 40%."}

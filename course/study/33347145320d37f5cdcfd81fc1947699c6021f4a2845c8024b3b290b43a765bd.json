@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.asset.r3.a","errors":["Крайние 600 и 800 оставляют одну сторону без выигрыша."],"maximum":"7200 ÷ 12 = 600, 9600 ÷ 12 = 800. От 601 до 799 ₽ за час.","mode":"self_check","prompt_sha256":"1cd3b8eee9bd7b9ffaed900c4626adedecc79029f1949ef07f1663cc352e731a","max":0,"xp":0}

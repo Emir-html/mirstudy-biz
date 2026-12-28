@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.demand-price.s3.a","errors":["Не умножай общие расходы на тираж."],"maximum":"8 × 30 + 4 × 40 − 200 = 200 ₽. Предел 400 − 250 = 150 ₽, фактический запуск дороже.","mode":"self_check","prompt_sha256":"110fa6f5452aae8d728810bff0ba12f17aa991f502edb3f82e4e0b9fba19cb46","max":0,"xp":0}

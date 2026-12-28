@@ -1,0 +1,1 @@
+{"id":"msbiz.w13r.migration.r2.a","errors":["Весь поток договоров не равен приросту."],"maximum":"12 × 120 − 18 × 60 − 400 = −40 ₽. Проверка 30 × 120 − 18 × 180 − 400 = −40 ₽. Запуск убыточен.","mode":"self_check","prompt_sha256":"c6ef4b244ae431224f84b9ee0af130bcb6b8b1487ffc97e7fabd27eebf8b042b","max":0,"xp":0}
