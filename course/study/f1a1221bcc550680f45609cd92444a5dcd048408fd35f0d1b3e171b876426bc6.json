@@ -1,0 +1,1 @@
+{"correct_zero_based":0,"reason":"Разность доступна, а для относительного роста пришлось бы делить на ноль.","math":["\\Delta Y=100\\left(\\frac{y_1}{n_1}-\\frac{y_0}{n_0}\\right)=100\\left(\\frac{2}{100}-\\frac{0}{80}\\right)=2 \\text{п. п.}"]}

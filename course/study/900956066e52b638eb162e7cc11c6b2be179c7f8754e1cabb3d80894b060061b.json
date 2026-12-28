@@ -1,0 +1,1 @@
+{"correct_zero_based":1,"reason":"Расчёт требует семи одновременно работающих людей. За шестью стойками такая работа пока невозможна.","math":["n=\\left\\lceil\\frac{\\lambda}{u}\\right\\rceil=\\left\\lceil\\frac{54}{8}\\right\\rceil=7"]}

@@ -1,0 +1,1 @@
+{"correct_zero_based":1,"reason":"Кратность сначала даёт цену операций. Из неё надо вычесть чистый долг.","math":["E=k\\cdot\\mathrm{EBITDA}-D_{\\text{ч}}=5\\cdot16-22=58 \\text{млн ₽}"]}

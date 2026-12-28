@@ -1,0 +1,1 @@
+{"correct_zero_based":1,"reason":"Ограничение переместилось с исполнения на спрос.","math":["\\mathrm{SOM}=\\min(\\alpha \\mathrm{SAM},K)=\\min(0{,}15\\cdot600,120)=90"]}
