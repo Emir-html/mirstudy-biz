@@ -1,0 +1,1 @@
+{"correct_zero_based":0,"reason":"В широком расчёте деньги заменили дебиторскую задолженность. В торговом цикле денег на счёте нет.","math":["\\Delta W=\\Delta\\mathrm{AR}=-20 \\text{тыс. ₽}","\\Delta\\mathrm{CA}=-20+20=0\\,\\text{тыс. ₽}","\\Delta\\mathrm{NWC}=\\Delta\\mathrm{CA}-\\Delta\\mathrm{CL}=0-0=0"]}
